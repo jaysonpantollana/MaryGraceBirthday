@@ -1,0 +1,79 @@
+- main [ref=e12]:
+  - button "Toggle music" [ref=e13] [cursor=pointer]
+  - generic [ref=e18]:
+    - generic [aria-hidden]:
+      - generic: 🎀
+      - generic: 🤍
+      - generic: 🎀
+      - generic: 🤍
+    - paragraph [ref=e19]: today is all about you
+    - heading [level=2] [ref=e20]:
+      - text: Happy
+      - emphasis [ref=e21]: Birthday
+    - paragraph [ref=e22]: Mary Grace
+    - paragraph [ref=e23]: may the Lord bless you and keep you · may the Lord make His face shine upon you and give you peace
+  - generic [ref=e26]:
+    - generic [ref=e27]:
+      - generic [ref=e28]: a few moments
+      - heading "Sweet Memories ♡" [level=3] [ref=e29]
+    - generic [ref=e31]:
+      - figure "so graceful ✧" [ref=e32]:
+        - img "Mary Grace smiling in a cave-style restaurant" [ref=e33]
+      - figure "happy birthday! ♡" [ref=e35]:
+        - img "Mary Grace holding a birthday message card" [ref=e36]
+      - figure "roses for you 🤍" [ref=e38]:
+        - img "Mary Grace with a bouquet of red roses" [ref=e39]
+      - figure "the birthday girl ₊˚" [ref=e41]:
+        - img "Mary Grace holding her birthday bouquet" [ref=e42]
+    - generic [aria-hidden] [ref=e44]:
+      - generic [ref=e45]: ✿
+      - generic [ref=e46]: ♡
+      - generic [ref=e47]: ❀
+      - generic [ref=e48]: 🎀
+      - generic [ref=e49]: ♡
+      - generic [ref=e50]: ✿
+  - generic [ref=e51]:
+    - generic [ref=e52]:
+      - generic [ref=e53]: off the court
+      - heading "Pickleball Days 🏓" [level=3] [ref=e54]
+      - paragraph [ref=e55]: Team CATS · MSU-IIT · Marawi memories
+    - generic [ref=e57]:
+      - figure "MVP energy Mary Grace Cabalhin ✧" [ref=e58]:
+        - img "Mary Grace Cabalhin pickleball women player poster" [ref=e60]
+        - generic [ref=e61]:
+          - generic [ref=e62]: MVP energy
+          - text: Mary Grace Cabalhin ✧
+      - figure "Team CATS the whole squad ♡" [ref=e63]:
+        - img "Team CATS pickleball team photo" [ref=e65]
+        - generic [ref=e66]:
+          - generic [ref=e67]: Team CATS
+          - text: the whole squad ♡
+      - figure "game face on ready to serve ₊˚" [ref=e68]:
+        - img "Mary Grace playing pickleball in a ready stance" [ref=e70]
+        - generic [ref=e71]:
+          - generic [ref=e72]: game face on
+          - text: ready to serve ₊˚
+    - generic [aria-hidden] [ref=e73]:
+      - generic [ref=e74]: 🏓
+      - generic [ref=e75]: ♡
+      - generic [ref=e76]: ✿
+      - generic [ref=e77]: 🏓
+      - generic [ref=e78]: ♡
+  - generic [ref=e80]:
+    - generic [ref=e82]: from your team CATS
+    - heading "Dear Ate Mary Grace," [level=3] [ref=e83]
+    - paragraph [ref=e84]: Happy birthday, Ate Mary Grace! Ambot, wala ko kabalo pila na imong edad—basta kay tigulang na ka! Haha. May the Lord bless you and keep you; may the Lord make His face shine upon you and give you peace.
+    - paragraph [ref=e85]: Enjoy your special day! You are truly such a good person, especially back when we were in Marawi; very nice gyud ka ka-bonding. To be honest, you and Ate Nina are the ones who really keep the connection alive within the team. Throughout my entire sports journey from Grade 3 to Grade 12, joining all those tournaments and regional meets, I have never experienced team bonding quite like what we had at MSU-SAA in Marawi. You and Ate Nina really made those moments unforgettable even though Gi-unfriend Taka and gave you some attitude. I'm sorry, I'm just a "werewolf," hahahaha!
+    - paragraph [ref=e86]:
+      - text: Anyways, thank you for being such a wonderful teammate and for bringing so many unforgettable memories to Team CATS. You truly live up to your name such a
+      - strong [ref=e87]: GRACEFUL
+      - text: person. This isn't just about pickleball; it's about how you bring the
+      - strong [ref=e88]: MERRY
+      - text: (Mary) and the
+      - strong [ref=e89]: GRACE
+      - text: within you to the game, to CATS, to your family, and most importantly, to the LORD.
+    - paragraph [ref=e90]: Happy birthday again, Ate Mary Grace!
+    - paragraph [ref=e91]: — with love, from your CATS family ♡
+  - generic [ref=e92]:
+    - paragraph [ref=e93]: Made with 🤍 · for Mary Grace
+    - paragraph [ref=e94]: Merry & Graceful, always ✧

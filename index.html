@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Mary Grace! 🎀</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎀</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= WELCOME SCREEN ================= -->
+  <section id="welcome" class="welcome" aria-label="Welcome">
+    <div class="petals" id="petals" aria-hidden="true"></div>
+
+    <div class="welcome-inner">
+      <p class="welcome-sub">a little surprise for you...</p>
+      <h1 class="welcome-title">
+        <span class="line line-1">Happy</span>
+        <span class="line line-2">Birthday</span>
+        <span class="line line-3">Mary Grace</span>
+      </h1>
+      <div class="cake" aria-hidden="true">🎂</div>
+      <p class="tap-hint">
+        <span class="tap-ring"></span>
+        tap anywhere to come in
+      </p>
+    </div>
+
+    <canvas id="confetti" aria-hidden="true"></canvas>
+  </section>
+
+  <!-- ================= HOME ================= -->
+  <main id="home" class="home" hidden>
+
+    <!-- floating music button -->
+    <button id="musicToggle" class="music-btn is-playing" aria-label="Toggle music">
+      <span class="music-note">♪</span>
+      <span class="music-bars"><i></i><i></i><i></i></span>
+    </button>
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-balloons" aria-hidden="true">
+        <span class="balloon b1">🎀</span>
+        <span class="balloon b2">🤍</span>
+        <span class="balloon b3">🎀</span>
+        <span class="balloon b4">🤍</span>
+      </div>
+      <p class="hero-eyebrow">today is all about you</p>
+      <h2 class="hero-title">Happy<br /><em>Birthday</em></h2>
+      <p class="hero-name">Mary Grace</p>
+      <p class="hero-wish">may the Lord bless you and keep you · may the Lord make His face shine upon you and give you peace</p>
+      <div class="scroll-cue" aria-hidden="true">
+        <span></span>
+      </div>
+    </header>
+
+    <!-- GALLERY -->
+    <section class="gallery-section">
+      <div class="section-head">
+        <span class="kicker">a few moments</span>
+        <h3>Sweet Memories <span class="heart">♡</span></h3>
+      </div>
+
+      <div class="rail-wrap">
+        <div class="gallery" id="galleryRail">
+          <figure class="polaroid tilt-left">
+            <img src="public/1.jpg" alt="Mary Grace smiling in a cave-style restaurant" loading="lazy" />
+            <figcaption>so graceful ✧</figcaption>
+          </figure>
+          <figure class="polaroid tilt-right">
+            <img src="public/2.jpg" alt="Mary Grace holding a birthday message card" loading="lazy" />
+            <figcaption>happy birthday! ♡</figcaption>
+          </figure>
+          <figure class="polaroid tilt-left">
+            <img src="public/3.jpg" alt="Mary Grace with a bouquet of red roses" loading="lazy" />
+            <figcaption>roses for you 🤍</figcaption>
+          </figure>
+          <figure class="polaroid tilt-right">
+            <img src="public/4.jpg" alt="Mary Grace holding her birthday bouquet" loading="lazy" />
+            <figcaption>the birthday girl ₊˚</figcaption>
+          </figure>
+        </div>
+
+        <button class="rail-nav-btn" type="button" data-nav="-1" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" /></svg>
+        </button>
+        <button class="rail-nav-btn" type="button" data-nav="1" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" /></svg>
+        </button>
+      </div>
+
+      <div class="court-dots" id="galleryDots" aria-hidden="true"></div>
+
+      <div class="doodle-row" aria-hidden="true">
+        <span>✿</span><span>♡</span><span>❀</span><span>🎀</span><span>♡</span><span>✿</span>
+      </div>
+    </section>
+
+    <!-- PICKLEBALL ROW -->
+    <section class="court-section">
+      <div class="court-lines" aria-hidden="true"></div>
+      <div class="section-head">
+        <span class="kicker">off the court</span>
+        <h3>Pickleball Days <span class="paddle">🏓</span></h3>
+        <p class="section-sub">Team CATS · MSU-IIT · Marawi memories</p>
+      </div>
+
+      <div class="rail-wrap">
+        <div class="court-rail" id="courtRail">
+          <figure class="court-card">
+            <span class="court-tape" aria-hidden="true"></span>
+            <img src="public/pickleball 1.jpg" alt="Mary Grace Cabalhin pickleball women player poster" loading="lazy" />
+            <figcaption>
+              <span class="badge">MVP energy</span>
+              Mary Grace Cabalhin ✧
+            </figcaption>
+          </figure>
+
+          <figure class="court-card">
+            <span class="court-tape" aria-hidden="true"></span>
+            <img src="public/pickleball 2.jpg" alt="Team CATS pickleball team photo" loading="lazy" />
+            <figcaption>
+              <span class="badge">Team CATS</span>
+              the whole squad ♡
+            </figcaption>
+          </figure>
+
+          <figure class="court-card">
+            <span class="court-tape" aria-hidden="true"></span>
+            <img src="public/pickleball 3.jpg" alt="Mary Grace playing pickleball in a ready stance" loading="lazy" />
+            <figcaption>
+              <span class="badge">game face on</span>
+              ready to serve ₊˚
+            </figcaption>
+          </figure>
+        </div>
+
+        <button class="rail-nav-btn" type="button" data-nav="-1" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" /></svg>
+        </button>
+        <button class="rail-nav-btn" type="button" data-nav="1" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" /></svg>
+        </button>
+      </div>
+
+      <div class="court-dots" id="courtDots" aria-hidden="true"></div>
+      <div class="court-doodles" aria-hidden="true">
+        <span>🏓</span><span>♡</span><span>✿</span><span>🏓</span><span>♡</span>
+      </div>
+    </section>
+
+    <!-- LETTER -->
+    <section class="letter-section">
+      <div class="letter">
+        <div class="letter-tape" aria-hidden="true"></div>
+        <span class="kicker">from your team CATS</span>
+        <h3>Dear Ate Mary Grace,</h3>
+
+        <p>Happy birthday, Ate Mary Grace! Ambot, wala ko kabalo pila na imong edad—basta kay tigulang na ka! Haha. May the Lord bless you and keep you; may the Lord make His face shine upon you and give you peace.</p>
+
+        <p>Enjoy your special day! You are truly such a good person, especially back when we were in Marawi; very nice gyud ka ka-bonding. To be honest, you and Ate Nina are the ones who really keep the connection alive within the team. Throughout my entire sports journey from Grade 3 to Grade 12, joining all those tournaments and regional meets, I have never experienced team bonding quite like what we had at MSU-SAA in Marawi. You and Ate Nina really made those moments unforgettable even though Gi-unfriend Taka and gave you some attitude. I'm sorry, I'm just a "werewolf," hahahaha!</p>
+
+        <p>Anyways, thank you for being such a wonderful teammate and for bringing so many unforgettable memories to Team CATS. You truly live up to your name such a <strong>GRACEFUL</strong> person. This isn't just about pickleball; it's about how you bring the <strong>MERRY</strong> (Mary) and the <strong>GRACE</strong> within you to the game, to CATS, to your family, and most importantly, to the LORD.</p>
+
+        <p class="letter-close">Happy birthday again, Ate Mary Grace!</p>
+
+        <p class="letter-sign">— with love, from your CATS family ♡</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>Made with 🤍 &nbsp;·&nbsp; for Mary Grace</p>
+      <p class="footer-small">Merry &amp; Graceful, always ✧</p>
+    </footer>
+  </main>
+
+  <audio id="bgMusic" src="music/housewife%20x%20pillowtalk%20(rapidsongs%20mashup).mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

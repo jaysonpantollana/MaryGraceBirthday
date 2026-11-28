@@ -1,0 +1,32 @@
+- region "Welcome" [ref=e1] [cursor=pointer]:
+  - generic [aria-hidden]:
+    - generic: 🌸
+    - generic: 🤍
+    - generic: 🎀
+    - generic: 🌸
+    - generic: 🌸
+    - generic: 💕
+    - generic: 🎀
+    - generic: 💕
+    - generic: 🌸
+    - generic: 🤍
+    - generic: 🌸
+    - generic: 💕
+    - generic: 💕
+    - generic: 💕
+    - generic: 🎀
+    - generic: 🤍
+    - generic: ❀
+    - generic: 🌸
+    - generic: 🤍
+    - generic: 🎀
+    - generic: ❀
+    - generic: 💕
+  - generic [ref=e2]:
+    - paragraph [ref=e3]: a little surprise for you...
+    - heading "Happy Birthday Mary Grace" [level=1] [ref=e4]:
+      - generic [ref=e5]: Happy
+      - generic [ref=e6]: Birthday
+      - generic [ref=e7]: Mary Grace
+    - generic [aria-hidden] [ref=e8]: 🎂
+    - paragraph [ref=e9]: tap anywhere to come in
